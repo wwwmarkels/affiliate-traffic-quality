@@ -1,0 +1,10 @@
+publisher_id,inventory_type,cliques,conversoes,taxa_conversao_pct,payout_brl,conversoes_suspeitas,ctit_rapido,ip_concentrado,click_id_duplicado,geo_fora,payout_em_risco_brl,pct_cliques_rajada,pct_suspeito,alerta_conversao_alta,status
+PID_1008,app,715,118,16.5,1416.0,58,1,50,15,0,696.0,0.043,0.492,True,BLOQUEAR
+PID_1006,app,800,76,9.5,912.0,31,31,0,0,0,372.0,0.0,0.408,False,BLOQUEAR
+PID_1007,programatica,1500,36,2.4,432.0,15,2,0,0,14,180.0,0.0,0.417,False,BLOQUEAR
+PID_1004,comparador,700,38,5.43,456.0,4,4,0,0,0,48.0,0.0,0.105,False,REVISAR
+PID_1009,rede_de_apps,1600,9,0.56,108.0,0,0,0,0,0,0.0,0.532,0.0,False,REVISAR
+PID_1001,cashback,1400,83,5.93,996.0,0,0,0,0,0,0.0,0.0,0.0,False,OK
+PID_1002,cupons,1200,61,5.08,732.0,0,0,0,0,0,0.0,0.0,0.0,False,OK
+PID_1003,conteudo,900,29,3.22,348.0,0,0,0,0,0,0.0,0.0,0.0,False,OK
+PID_1005,influenciador,600,16,2.67,192.0,0,0,0,0,0,0.0,0.0,0.0,False,OK
