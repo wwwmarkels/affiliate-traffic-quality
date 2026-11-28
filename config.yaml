@@ -1,0 +1,17 @@
+# Regras de qualidade de tráfego.
+# Ajuste os limites conforme a campanha, sem mexer no código.
+
+campaign:
+  name: "Campanha de app (exemplo)"
+  allowed_countries: ["BR", "MX"]   # geos contratados com o anunciante
+
+rules:
+  ctit_min_seconds: 10        # conversão mais rápida que isso: click injection
+  ip_max_conversions: 3       # a partir disso no mesmo IP: click farm
+  burst_min_clicks: 10        # cliques do mesmo IP no mesmo publisher: click spamming
+  cr_high_multiplier: 2.0     # taxa de conversão acima de 2x a mediana: alerta
+
+status:
+  review_pct: 0.05            # 5% de conversões suspeitas: REVISAR
+  block_pct: 0.20             # 20% de conversões suspeitas: BLOQUEAR
+  burst_review_pct: 0.15      # 15% dos cliques em rajada: REVISAR
